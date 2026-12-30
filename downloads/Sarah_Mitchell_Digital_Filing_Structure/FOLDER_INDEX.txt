@@ -1,0 +1,12 @@
+FOLDER INDEX
+
+01_Executive_Office — Sarah's calendar, briefing notes and correspondence.
+02_Meetings — Agendas, minutes and action logs for virtual meetings.
+03_Research_and_Presentations — Presentation drafts, approved slides and source material.
+04_Programme_Operations — Programme updates and operational reporting.
+05_Stakeholder_Management — Verified professional contacts and partner correspondence.
+06_Task_Management — Current task trackers and completed actions.
+07_Templates_and_Reference — Reusable templates and working references.
+08_Archive — Records moved out of active working folders under retention policy.
+
+Use the START_HERE_README.txt file for naming, versioning and remote-access guidance.
